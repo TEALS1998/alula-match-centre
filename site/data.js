@@ -876,13 +876,13 @@ window.ALULA_DATA = {
    "firstHalfRounds": 17,
    "standing": {
     "pos": 1,
-    "p": 11,
-    "w": 10,
+    "p": 12,
+    "w": 11,
     "d": 1,
     "l": 0,
-    "gf": 28,
+    "gf": 29,
     "ga": 6,
-    "pts": 31,
+    "pts": 34,
     "asOfRound": 13
    },
    "table": {
@@ -906,12 +906,12 @@ window.ALULA_DATA = {
      [
       "العلا",
       1,
-      31,
+      34,
+      12,
       11,
-      10,
       1,
       0,
-      28,
+      29,
       6
      ],
      [
@@ -1094,12 +1094,12 @@ window.ALULA_DATA = {
       "البكيرية",
       18,
       6,
-      12,
+      13,
       1,
       3,
-      8,
+      9,
       10,
-      26
+      27
      ]
     ]
    },
@@ -1496,7 +1496,11 @@ window.ALULA_DATA = {
      "home": "البكيرية",
      "away": "العلا",
      "venue": "ملعب نادي البكيرية (البكيرية)",
-     "status": "upcoming"
+     "status": "played",
+     "score": [
+      0,
+      1
+     ]
     },
     {
      "id": "l14",
